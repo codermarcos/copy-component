@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img"
+  aria-label="Copy Component">
+  <title>Copy</title>
+  <desc>Logo for a copy-to-clipboard component: two stacked rounded squares</desc>
+  <rect width="128" height="128" rx="24" ry="24" fill="#1e90ff" />
+  <g transform="translate(30, 24)" stroke="#ffffff" stroke-width="6" fill="none"
+    stroke-linecap="round" stroke-linejoin="round">
+    <rect x="16" y="0" rx="8" ry="8" width="52" height="60" />
+    <rect x="0" y="18" rx="8" ry="8" width="52" height="60" fill="#1e90ff" />
+    <line x1="12" y1="42" x2="40" y2="42" />
+    <line x1="12" y1="56" x2="32" y2="56" />
+  </g>
+</svg>

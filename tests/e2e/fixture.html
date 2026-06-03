@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>copy-component fixture</title>
+    <style>
+      :root {
+        --brand: rgb(30, 144, 255);
+        --brand-dark: rgb(0, 100, 200);
+        --spacing-md: 16px;
+        --radius: 8px;
+        --surface: var(--brand);
+      }
+      @font-face {
+        font-family: 'LocalBrandFont';
+        src: url('/fonts/brand.woff2') format('woff2');
+        font-weight: 400;
+        font-style: normal;
+      }
+      body {
+        font-family: 'Inter', 'LocalBrandFont', 'Helvetica Neue', sans-serif;
+      }
+      .card {
+        display: flex;
+        flex-direction: column;
+        padding: var(--spacing-md);
+        background-color: var(--surface);
+        color: white;
+        border-radius: var(--radius);
+      }
+      .card:hover {
+        background-color: var(--brand-dark);
+      }
+      .card .title {
+        font-size: 20px;
+        font-weight: 700;
+      }
+      .card .body {
+        font-size: 14px;
+        opacity: 0.9;
+      }
+      @media (max-width: 600px) {
+        .card {
+          padding: 8px;
+        }
+      }
+      @keyframes fade-in {
+        from { opacity: 0; }
+        to { opacity: 1; }
+      }
+      .animated {
+        animation: fade-in 1s ease-out;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <article id="target" class="card animated" data-kind="demo" style="box-shadow: 0 2px 8px rgba(0,0,0,0.2)">
+        <h2 class="title">Hello</h2>
+        <p class="body">Copy me please.</p>
+      </article>
+    </main>
+    <script>
+      // A style applied via JS — should show up as inline style.
+      document.getElementById('target').style.outline = '2px solid red';
+    </script>
+  </body>
+</html>
